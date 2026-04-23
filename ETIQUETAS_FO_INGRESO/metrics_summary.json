@@ -1,0 +1,13 @@
+{
+  "mAP50": 0.9834,
+  "mAP50-95": 0.7373,
+  "precision": 0.981,
+  "recall": 0.9793,
+  "confianza_promedio": 0.8482974171638489,
+  "num_clases": 3,
+  "clases": [
+    "ETIQUETA 1",
+    "ETIQUETA 2",
+    "MANGA"
+  ]
+}
